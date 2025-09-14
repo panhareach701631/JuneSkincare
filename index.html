@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JUNE SKINCARE</title>
+
+  <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Animate on Scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background: linear-gradient(90deg, rgb(164, 84, 239), rgb(106, 0, 205));
+    }
+    .navbar .nav-link {
+      color: #fff !important;
+      transition: 0.3s;
+    }
+    .navbar .nav-link:hover {
+      color: #ffe066 !important;
+    }
+    .carousel-inner img {
+      height: 550px;
+    
+    }
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .footer {
+      background: rgb(50, 50, 50);
+      color: white;
+      padding: 30px 0;
+    }
+    .footer a {
+      color: white;
+      margin: 0 10px;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+    .footer a:hover {
+      color: #ffe066;
+    }
+
+
+    img{
+    width: 200px;
+    height: 300px;
+    }
+
+    footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-link:hover {
+  color: #FFA500; /* e.g. change to a bright color on hover */
+  text-decoration: underline;
+}
+
+.footer-pay-icon {
+  opacity: 0.8;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.footer-pay-icon:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.social-icon {
+  transition: color 0.3s, transform 0.3s;
+}
+
+.social-icon:hover {
+  color: #FFA500; /* color accent */
+  transform: scale(1.2);
+}
+
+  .carousel-img { /* crop without distortion */
+    height: 65vh;          /* 65% of screen height on desktop */
+  }
+
+  /* Smaller height for tablets */
+  @media (max-width: 992px) {
+    .carousel-img {
+      height: 50vh;
+    }
+  }
+
+  /* Even smaller height for phones */
+  @media (max-width: 576px) {
+    .carousel-img {
+      height: 35vh;
+    }
+  }
+
+
+  .btn{
+    background-color: rgb(152, 66, 232);
+    font-weight: bold;
+    border: solid;
+
+  }
+
+.container-lg{
+  background-color: rgb(150, 63, 231)
+}
+
+  </style>
+</head>
+<body>
+    <!--Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+    <div class="container-fluid">
+      <a href="#" class="navbar-brand fs-2 fw-bold me-5">JUNE</a>
+      
+      <div class="d-flex d-lg-none">
+        <a href="#"><i class="bi bi-facebook text-light me-3"></i></a>
+        <a href="#"><i class="bi bi-instagram text-light me-3"></i></a>
+        <a href="#"><i class="bi bi-telephone text-light"></i></a>
+      </div>
+      
+      <!-- ✅ Fixed Hamburger -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse fw-bold" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-4 fs-5">
+          <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+          <li class="nav-item dropdown">
+   
+            <a class="nav-link dropdown-toggle" href="#" id="dropdownMenuButton1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Product
+            </a>
+            <ul class="dropdown-menu fw-bold" aria-labelledby="dropdownMenuButton1">
+              <li><a class="dropdown-item" href="#">Skincare</a></li>
+              <li><a class="dropdown-item" href="#">Lotion</a></li>
+              <li><a class="dropdown-item" href="#">Skin Healthy</a></li>
+              <li><a class="dropdown-item" href="#">Sunscreem</a></li>
+
+            </ul>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+
+        <form class="d-flex me-3">
+          <input type="search" class="form-control me-2" placeholder="Search...">
+          <button class=" btn-light "><i class="bi bi-search"></i></button>
+        </form>
+
+        <div class="d-none d-lg-flex">
+          <a href="#"><i class="bi bi-facebook text-light me-3"></i></a>
+          <a href="#"><i class="bi bi-instagram text-light me-3"></i></a>
+          <a href="#"><i class="bi bi-telephone text-light"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<!-- Carousel -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://i.pinimg.com/1200x/80/22/a0/8022a0ff6082167bc20397962ac41b44.jpg" 
+           class="d-block w-100 img-fluid carousel-img animate__animated animate__fadeIn" 
+           alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/736x/42/6d/e1/426de1acdb0dd0afee94f580c25a415d.jpg" 
+           class="d-block w-100 img-fluid carousel-img animate__animated animate__fadeIn" 
+           alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/736x/0f/13/8b/0f138b1ca11bd46b6041b1f4f1358aa5.jpg" 
+           class="d-block w-100 img-fluid carousel-img animate__animated animate__fadeIn" 
+           alt="...">
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+  <!-- Products -->
+  <div class="container-lg py-5">
+    <h2 class="text-center mb-5 fw-bold">Our Products</h2>
+    <div class="row g-4">
+
+      <!-- Row 1 -->
+      <div class="col-lg-3 col-md-4 col-12">
+        <div class="card product-card">
+        <img src="https://i.pinimg.com/736x/8e/b9/7b/8eb97bdc99e8b78e92014f6a9f92b9b0.jpg" class="card-img-top">
+        <div class="card-body">
+            <h5 class="text-danger fw-bold">$21</h5>
+            <p>Summer Casual Dress</p><button class="btn btn-success">Buy Now</button>
+        </div>
+    </div>
+</div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/89/e5/3b/89e53b4697c9662e18779b2868442f3e.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$29</h5><p>Elegant Black Gown</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/fc/ab/51/fcab51f839347978784efc25fbbc03ba.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$99</h5><p>Luxury Evening Dress</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/06/d8/f3/06d8f357716486251409a6b5e24776d4.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$30</h5><p>Boho Style Outfit</p><button class="btn btn-success">Buy Now</button></div></div></div>
+
+      <!-- Row 2 -->
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/82/b9/af/82b9af7b6331d9982a9beacae2718043.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Classic White Shirt</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/3b/99/cd/3b99cddf203a39f893ea701bf7d90180.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Street Fashion Hoodie</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/06/0e/36/060e364f0ca38de02a406b15ab9fc185.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Floral Summer Dress</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/1d/fc/a3/1dfca35418198458c7714a5435e474f6.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Modern Grey Blazer</p><button class="btn btn-success">Buy Now</button></div></div></div>
+
+      <!-- Row 3 -->
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/9f/a9/40/9fa9402f92698fba26ce71c9aa3dd7d0.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Casual Denim Jacket</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/76/b5/45/76b545d117b33a03bda4668746f5e6c4.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$80</h5><p>Vintage Leather Coat</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/7b/d9/b7/7bd9b76945e8d72cb7812a842c9dbbc0.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$14</h5><p>Simple Summer Tee</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/9b/64/8d/9b648dbef9e24dac0a6d685a9ffc7a79.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$36</h5><p>Trendy Red Skirt</p><button class="btn btn-success">Buy Now</button></div></div></div>
+
+      <!-- Row 4 -->
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/736x/f8/02/9c/f8029cffc1e18afe66712ca05c7fdce6.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$100</h5><p>Luxury Bridal Dress</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/5c/c7/ae/5cc7ae30d35d9be9650ed5e627667c27.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$22</h5><p>Elegant Red Dress</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/6d/12/08/6d1208a608327de29a393dfddd94f1a8.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Blue Office Shirt</p><button class="btn btn-success">Buy Now</button></div></div></div>
+      <div class="col-lg-3 col-md-4 col-12"><div class="card product-card"><img src="https://i.pinimg.com/1200x/11/52/cc/1152cc6070e83565962233123e4f9ddf.jpg" class="card-img-top"><div class="card-body"><h5 class="text-danger fw-bold">$20</h5><p>Basic White Top</p><button class="btn btn-success">Buy Now</button></div></div></div>
+
+    </div>
+  </div>
+
+ <footer class="footer text-light pt-5 pb-4 border border-3 border-light fw-bold" style="  background-color: rgb(150, 63, 231)">
+  <div class="container">
+    <div class="row">
+
+      <!-- Contact & Payment Methods -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase mb-3">Contact Us</h5>
+        <p>096 81 25 991 | 099 99 99 99</p>
+        <p>012 12 12 12 | 007 007 000</p>
+
+        
+        <div class="d-flex gap-2 align-items-center mt-lg-5 mt-md-4 mt-sm-4 mt-xl-auto ">
+          <h6 class="text-uppercase mt-4">Our Cooperation</h6>
+          <img src="https://i.pinimg.com/736x/17/c7/4e/17c74e715ecaa846b3b2061ea872976b.jpg" alt="Wing" width="60" class="footer-pay-icon"
+            style="width: 70px; border-radius: 70px; height: 60px;">
+          <img src="https://i.pinimg.com/736x/f2/f1/9f/f2f19f595cb504f23872c3392ab534d0.jpg" alt="Acleda" width="60" class="footer-pay-icon"
+            style="width: 70px; border-radius: 70px; height: 60px;">
+          <img src="https://i.pinimg.com/736x/cb/00/f8/cb00f81289dbac2136bc4f0deaf47662.jpg" alt="ABA" class="footer-pay-icon"
+          style="width: 70px; border-radius: 70px; height: 60px;">
+          <!-- <img src="https://i.pinimg.com/736x/27/7d/33/277d3376d5be3713efdd8fb4b79216bd.jpg" alt="True Money" width="60" class="footer-pay-icon"
+           style="width: 70px; border-radius: 70px; height: 60px;"
+          > -->
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light footer-link">New Product</a></li>
+          <li><a href="#" class="text-light footer-link">Women's Lotion</a></li>
+          <li><a href="#" class="text-light footer-link">Men's Lotion</a></li>
+          <!-- <li><a href="#" class="text-light footer-link">Beauty & Heathy</a></li> -->
+        </ul>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 text-center text-md-start">
+        <h5 class="text-uppercase mb-3">Follow Us</h5>
+        <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+          <a href="#" class="text-light social-icon"><i class="bi bi-facebook fs-4"></i></a>
+          <a href="#" class="text-light social-icon"><i class="bi bi-tiktok fs-4"></i></a>
+          <a href="#" class="text-light social-icon"><i class="bi bi-telegram fs-4"></i></a>
+          <a href="#" class="text-light social-icon"><i class="bi bi-youtube fs-4"></i></a>
+        </div>
+
+        <p class="mt-4 mb-0">JUNE SKINCARE CAMBODIA</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+</body>
+</html>
